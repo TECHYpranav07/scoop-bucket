@@ -1,12 +1,12 @@
 {
-    "version": "1.0.3",
-    "description": "Free, open-source floating synced lyrics overlay for Windows (Spotify, YouTube, VLC & more).",
-    "homepage": "https://github.com/TECHYpranav07/VibeLyrics",
+    "version": "1.2.0",
+    "description": "Your lyrics. Over every window. Free GPLv3 Windows floating lyrics with 1-click Aa romanization (JP/KR/HI/AR/RU/ZH).",
+    "homepage": "https://techypranav07.github.io/VibeLyrics/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TECHYpranav07/VibeLyrics/releases/download/v1.0.3/VibeLyrics_v1.0.3_Windows.zip",
-            "hash": "21b586c2be623e61fcfcc0cb18063227db2d2774f28b48fba09e6d2aedd2f7df"
+            "url": "https://github.com/TECHYpranav07/VibeLyrics/releases/download/v1.2.0/VibeLyrics_v1.2.0_Windows.zip",
+            "hash": "0974cd9542520c32259a49a28277676ea148105f7c471a6ea92d94679ada3308"
         }
     },
     "extract_dir": "VibeLyrics",
