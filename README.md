@@ -4,7 +4,9 @@ Personal Scoop bucket for apps by **TECHYpranav07**.
 
 ## Available Apps
 
-- **VibeLyrics** (1.0.3) — Free, open-source floating synced lyrics overlay for Windows (Spotify, YouTube, VLC & more).
+- **VibeLyrics** (`1.2.0`) — Your lyrics. Over every window. Free GPLv3 Windows floating lyrics with 1-click `Aa` romanization (JP/KR/HI/AR/RU/ZH).
+  - Also on the [Microsoft Store](https://apps.microsoft.com/detail/9P5G48TPPQDN) (recommended — zero SmartScreen warning)
+  - Landing page: https://techypranav07.github.io/VibeLyrics/
 
 ## Install
 
